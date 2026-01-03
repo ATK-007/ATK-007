@@ -1,6 +1,29 @@
-# 💫 About Me:
-<br>🔭 I’m currently working on  <br>- Cybersecurity projects (Vulnerability Assessment, Network Security)  <br>- Secure web applications and hands-on labs<br>I’m looking to collaborate on  <br>- Cybersecurity & ethical hacking projects  <br>- Open-source security tools and web apps<br>I’m looking for help with  <br>- Advanced penetration testing techniques  <br>- Real-world security automation ideas  <br>I’m currently learning  <br>- Cybersecurity (VAPT, Network Security)  <br>- Cloud & AWS  <br>- Python for security and automation<br>Ask me about  <br>- Cybersecurity fundamentals  <br>- GitHub projects & resume building  <br>- C, Python, Web Development basics<br>Fun fact  <br>- I love turning security concepts into practical projects 🚀
+## 👨‍💻 About Me
 
+🔭 I’m currently working on  
+- Cybersecurity projects (Vulnerability Assessment, Network Security)  
+- Secure web applications and hands-on labs  
+
+👯 I’m looking to collaborate on  
+- Cybersecurity & ethical hacking projects  
+- Open-source security tools and web apps  
+
+🤝 I’m looking for help with  
+- Advanced penetration testing techniques  
+- Real-world security automation ideas  
+
+🌱 I’m currently learning  
+- Cybersecurity (VAPT, Network Security)  
+- Cloud & AWS  
+- Python for security and automation  
+
+💬 Ask me about  
+- Cybersecurity fundamentals  
+- GitHub projects & resume building  
+- C, Python, Web Development basics  
+
+⚡ Fun fact  
+- I love turning security concepts into practical projects 🚀
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/atmakuri_007) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Atmakuri Ashish) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashishatmakuri05@gmail.com) 
