@@ -44,6 +44,7 @@
 
 ---
 
-[![Profile Views](https://visitcount.itsvg.in/api?id=ATK-007&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Profile Views](https://komarev.com/ghpvc/?username=ATK-007&color=blueviolet&style=flat-square)](https://github.com/ATK-007)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
